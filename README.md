@@ -1,5 +1,7 @@
 # metaltura/node-react
 
+> **Dépôt archivé.** La bibliothèque metaltura tient maintenant dans un seul dépôt, [`metaltura/library`](https://github.com/metaltura/library), à partir de son étiquette [`v3.0.0`](https://github.com/metaltura/library/tree/v3.0.0) (PLAT-1780). Ce dépôt reste lisible à ses étiquettes `v1.0.0` à `v2.1.0`.
+
 La pile Node + Express + React : les patrons qui écrivent, depuis un modèle de domaine, une application avec un serveur Node et une interface React, puis son code. Un modèle qui branche ces patrons sur un domaine obtient un projet npm qui démarre par `npm install` puis `npm start`.
 
 ## Ce qu'il contient
